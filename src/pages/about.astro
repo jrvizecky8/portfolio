@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import portrait from '@/assets/images/maria.webp';
+import portrait from '@/assets/images/james-portrait.webp';
 import Icon from '@/components/ui/Icon.astro';
 import { about } from '@/config/about';
 import { siteConfig } from '@/config/site';
@@ -17,8 +17,9 @@ import { profileSchema } from '@/lib/schema';
   <header class="shell grid gap-12 pt-16 sm:pt-24 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-16">
     <div>
       <p class="rise eyebrow">{about.eyebrow}</p>
-      <h1 class="rise mt-6 max-w-[18ch] text-headline" style="--rise-step: 1">
-        {about.title} <span class="serif">{about.highlight}</span>
+      <h1 class="rise mt-6 text-headline" style="--rise-step: 1">
+        <span class="block">{about.title}</span>
+        <span class="serif block">{about.highlight}</span>
       </h1>
       <p class="rise mt-6 max-w-2xl text-lead text-body" style="--rise-step: 2">
         {about.text}
@@ -41,7 +42,7 @@ import { profileSchema } from '@/lib/schema';
         sizes="(min-width: 64rem) 22rem, 90vw"
         loading="eager"
         fetchpriority="high"
-        class="aspect-4/5 w-full rounded-card object-cover object-top"
+        class="aspect-4/5 w-full rounded-card object-cover object-top grayscale"
       />
       <p class="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-surface/90 px-3.5 py-1.5 text-sm font-medium backdrop-blur">
         <Icon name="map-pin" class="size-3.5" />
@@ -74,9 +75,27 @@ import { profileSchema } from '@/lib/schema';
             {String(index + 1).padStart(2, '0')}
           </span>
           <h3 class="mt-8 text-title">{item.title}</h3>
-          <p class="mt-3 text-muted">{item.text}</p>
+          <p class="mt-3 text-body">{item.text}</p>
         </li>
       ))}
     </ol>
+  </section>
+  <section class="shell mt-16 sm:mt-24" aria-labelledby="toolkit-title">
+    <h2 id="toolkit-title" class="reveal text-section">{about.toolkit.title}</h2>
+    <div class="mt-10 grid gap-5 md:grid-cols-2">
+      {about.toolkit.groups.map((group) => (
+        <article class="reveal rounded-card border border-line bg-surface p-7 sm:p-8">
+          <div class="flex size-10 items-center justify-center rounded-lg bg-[#d4f84a] text-[#121211]">
+            <Icon name={group.icon} class="size-5" />
+          </div>
+          <h3 class="mt-6 text-title">{group.title}</h3>
+          <ul class="mt-5 grid grid-cols-1 gap-3 border-t border-line pt-5 text-center text-body sm:grid-cols-3 md:grid-cols-2 lg:grid-cols-3">
+            {group.items.map((item) => (
+              <li class="flex items-center justify-center rounded-full border border-line px-3 py-2">{item}</li>
+            ))}
+          </ul>
+        </article>
+      ))}
+    </div>
   </section>
 </BaseLayout>

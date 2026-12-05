@@ -1,5 +1,5 @@
 export const hero = {
-  greeting: "Hi, I'm James.",
+  greeting: "Hi, I'm James -",
   title: 'I build',
   connector: 'digital experiences where',
   highlight: 'design meets engineering.',
@@ -76,8 +76,8 @@ export const testimonials = {
 };
 
 export const closing = {
-  eyebrow: "Let's work together",
-  title: 'Got something worth building?',
-  highlight: "Let's talk.",
-  text: "I'm open to full-time developer opportunities and select freelance projects. Tell me what you are working on.",
+  eyebrow: "Let's connect",
+  title: 'Great work starts',
+  highlight: 'with good people.',
+  text: 'Available for full-time opportunities, creative collaborations & select freelance projects.',
 };
