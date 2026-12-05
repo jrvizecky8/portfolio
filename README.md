@@ -31,7 +31,3 @@ npm run build
 - Website: [jamesvizecky.com](https://jamesvizecky.com) — in development
 - LinkedIn: [James Vizecky](https://www.linkedin.com/in/james-vizecky/)
 - Email: [jrvizecky@gmail.com](mailto:jrvizecky@gmail.com)
-
-## Credits
-
-Built upon the open-source [Maria](https://github.com/xocothemes/maria) Astro theme by Andrei Alba. See [LICENSE](./LICENSE) for original licensing and attribution.
