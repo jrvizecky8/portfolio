@@ -3,7 +3,7 @@ export const hero = {
   title: 'I build',
   connector: 'digital experiences where',
   highlight: 'design meets engineering.',
-  text: 'Frontend and WordPress developer with a passion for thoughtful interfaces, creative interactions, and scalable digital solutions.',
+  text: 'Breathing life into design through thoughtful development & an obsession with the finer details.',
   primary: { label: 'See selected work', href: '/#work' },
   secondary: { label: 'About me', href: '/about/' },
   facts: [
@@ -15,60 +15,62 @@ export const hero = {
 
 export const work = {
   eyebrow: 'Selected work',
-  title: 'Case studies',
-  text: 'A few projects where clarity was the whole job: dense workflows, high stakes, and people who needed the product to get out of the way.',
+  title: 'Built with intention',
+  text: '',
   /** How many featured case studies the homepage shows. */
   limit: 4,
 };
 
 export const services = {
   eyebrow: 'What I do',
-  title: 'From fuzzy brief to shipped product',
+  title: 'From pixels to production',
   items: [
     {
-      icon: 'lightbulb',
-      title: 'Product strategy',
-      text: 'Framing the real problem, mapping what users need first, and deciding what not to build.',
-    },
-    {
-      icon: 'workflow',
-      title: 'UX and flows',
-      text: 'Research, journeys, and information architecture for workflows that carry real weight.',
+      icon: 'code-2',
+      title: 'Frontend development',
+      text: 'Thoughtful, responsive interfaces built with modern technologies, clean code and an eye for detail.',
     },
     {
       icon: 'layers',
-      title: 'Design systems',
-      text: 'Tokens, components, and documentation that keep a growing product coherent.',
+      title: 'WordPress & Multisites',
+      text: 'Custom themes, advanced content architectures and scalable multisite networks with reusable components, centralized management and intuitive editing experiences.',
     },
     {
-      icon: 'pen-tool',
-      title: 'Interface craft',
-      text: 'High-fidelity UI, prototypes, and handoff details that survive contact with engineering.',
+      icon: 'sparkles',
+      title: 'Creative experiences',
+      text: 'Expressive motion, fluid transitions and purposeful interactions that transform static designs into immersive digital experiences.',
+    },
+    {
+      icon: 'server',
+      title: 'Web infrastructure',
+      text: 'Performance, hosting, integrations and technical solutions that keep the experience running behind the scenes.',
     },
   ],
 };
 
 export const testimonials = {
   eyebrow: 'Kind words',
-  title: 'What teams say',
+  title: 'Beyond the deliverables',
   items: [
     {
       quote:
-        'Maria took a dashboard our users tolerated and made it the part of the product they open first. She asked the questions nobody else on the team was asking.',
-      name: 'Daniel Brooks',
-      role: 'Head of Product, Nextpoint',
+        "James is super important both in the work he does and the kindness he brings, and I'm so thankful we have him!",
+      name: 'Hannah Vold',
+      role: 'Owner & Director of Finance, RE3 Creative',
     },
+    // Draft testimonial — pending Robert's approval before publication.
     {
       quote:
-        'She has a rare way of making complicated systems feel calm. Our caseworkers stopped asking for training after the redesign shipped.',
-      name: 'Priya Shah',
-      role: 'Director of Operations, b.combs',
+        "He takes ownership of complex projects, isn't afraid to dig into unfamiliar territory, and consistently finds ways to make things work better.",
+      name: 'Robert Swedeen',
+      role: 'Founder & Owner, Einstein SEO',
     },
+    // Draft testimonial — pending Joshua's approval before publication.
     {
       quote:
-        'Equal parts strategist and craftsperson. Every review with Maria left us with fewer screens and a clearer product.',
-      name: 'Lukas Weber',
-      role: 'Founder, Nestara',
+        'James has design chops. He understands the nuances of a design and knows how to translate them into a polished digital experience.',
+      name: 'Joshua Kennedy',
+      role: 'Founder & Managing Partner, North61',
     },
   ],
 };

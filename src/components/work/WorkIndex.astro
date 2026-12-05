@@ -18,7 +18,7 @@ const title = current > 1 ? `Work, page ${current} of ${total}` : 'Work';
 
 <BaseLayout
   title={title}
-  description="Selected product design case studies: dashboards, workflow tools, and mobile products, with the problem, the decisions, and the outcome."
+  description="Selected projects exploring design, development, and digital craftsmanship."
   prevUrl={current > 1 ? workPageHref(current - 1) : undefined}
   nextUrl={current < total ? workPageHref(current + 1) : undefined}
   structuredData={{
@@ -35,7 +35,7 @@ const title = current > 1 ? `Work, page ${current} of ${total}` : 'Work';
     highlight="clear and trustworthy."
   />
 
-  <section class="shell mt-16 sm:mt-20" aria-label="Case studies">
+  <section class="shell mt-16 sm:mt-20" aria-label="Selected work">
     <div class="grid gap-x-8 gap-y-16 md:grid-cols-2">
       {projects.map((project, index) => (
         <ProjectCard project={project} eager={index < 2} headingLevel="h2" />

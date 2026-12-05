@@ -7,7 +7,7 @@ export const siteConfig = {
   name: 'James Vizecky',
   title: 'James Vizecky - Frontend & Creative Developer',
   description:
-    'Frontend and creative developer specializing in WordPress, custom interfaces, and scalable digital experiences. Selected work and case studies.',
+    'Frontend and creative developer specializing in WordPress, custom interfaces, and scalable digital experiences. Selected work and projects.',
   siteUrl: 'https://jamesvizecky.com',
   language: 'en',
   locale: 'en_US',
