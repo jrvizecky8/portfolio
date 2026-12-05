@@ -1,13 +1,14 @@
 export const hero = {
   greeting: "Hi, I'm James.",
-  title: 'I build digital experiences where',
+  title: 'I build',
+  connector: 'digital experiences where',
   highlight: 'design meets engineering.',
   text: 'Frontend and WordPress developer with a passion for thoughtful interfaces, creative interactions, and scalable digital solutions.',
   primary: { label: 'See selected work', href: '/#work' },
   secondary: { label: 'About me', href: '/about/' },
   facts: [
     { value: 'Frontend', label: 'development' },
-    { value: 'WordPress', label: 'CMS engineering' },
+    { value: 'WordPress', label: 'engineering' },
     { value: 'Creative', label: 'digital experiences' },
   ],
 };
