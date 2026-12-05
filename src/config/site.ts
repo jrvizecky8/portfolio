@@ -4,31 +4,31 @@ export interface NavLink {
 }
 
 export const siteConfig = {
-  name: 'Maria',
-  title: 'Maria - Product designer portfolio',
+  name: 'James Vizecky',
+  title: 'James Vizecky - Frontend & Creative Developer',
   description:
-    'Maria is a product designer who turns dense workflows and fuzzy requirements into clear, trustworthy digital products. Selected work, case studies, and resume.',
-  siteUrl: 'https://maria.xocoweb.workers.dev',
+    'Frontend and creative developer specializing in WordPress, custom interfaces, and scalable digital experiences. Selected work and case studies.',
+  siteUrl: 'https://jamesvizecky.com',
   language: 'en',
   locale: 'en_US',
   dateLocale: 'en-US',
   socialImage: '/og-image.png',
 
   author: {
-    name: 'Maria Ionescu',
-    role: 'Product Designer',
-    location: 'Lisbon, Portugal',
-    email: 'hello@example.com',
+    name: 'James Vizecky',
+    role: 'Frontend & Creative Developer',
+    location: 'Minneapolis, Minnesota',
+    email: 'jrvizecky@gmail.com',
   },
 
   /** The pill above the homepage headline. Set `enabled: false` to remove it. */
   availability: {
     enabled: true,
-    label: 'Available for new projects from January 2027',
+    label: 'Available for full-time opportunities & select projects',
   },
 
   /** The button at the end of the header and in the mobile menu. */
-  action: { label: 'Get in touch', href: 'mailto:hello@example.com' },
+  action: { label: 'Get in touch', href: 'mailto:jrvizecky@gmail.com' },
 
   /** A PDF in `public/`, offered on the resume page. Leave empty to hide the button. */
   resumePdf: '',
@@ -39,10 +39,8 @@ export const siteConfig = {
   },
 
   socials: [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/' },
-    { label: 'Dribbble', href: 'https://dribbble.com/' },
-    { label: 'Behance', href: 'https://www.behance.net/' },
-    { label: 'Instagram', href: 'https://www.instagram.com/' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/james-vizecky/' },
+    { label: 'GitHub', href: 'https://github.com/jrvizecky8' },
   ] satisfies NavLink[],
 };
 

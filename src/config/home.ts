@@ -1,14 +1,14 @@
 export const hero = {
-  greeting: "Hi, I'm Maria.",
-  title: 'I design digital products that',
-  highlight: 'actually make sense.',
-  text: 'Ten-plus years helping teams turn messy problems into clear, useful experiences. Corporations, startups, scrappy independents: if there is a user confused somewhere, I want to fix that.',
+  greeting: "Hi, I'm James.",
+  title: 'I build digital experiences where',
+  highlight: 'design meets engineering.',
+  text: 'Frontend and WordPress developer with a passion for thoughtful interfaces, creative interactions, and scalable digital solutions.',
   primary: { label: 'See selected work', href: '/#work' },
   secondary: { label: 'About me', href: '/about/' },
   facts: [
-    { value: '10+', label: 'years in product design' },
-    { value: '40+', label: 'products shipped' },
-    { value: '12', label: 'design systems built' },
+    { value: 'Frontend', label: 'development' },
+    { value: 'WordPress', label: 'CMS engineering' },
+    { value: 'Creative', label: 'digital experiences' },
   ],
 };
 
@@ -76,5 +76,5 @@ export const closing = {
   eyebrow: "Let's work together",
   title: 'Got something worth building?',
   highlight: "Let's talk.",
-  text: 'I take on a few product design engagements each quarter, from a focused audit to a full redesign. Tell me what you are working on.',
+  text: "I'm open to full-time developer opportunities and select freelance projects. Tell me what you are working on.",
 };
