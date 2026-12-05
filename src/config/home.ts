@@ -9,7 +9,7 @@ export const hero = {
   facts: [
     { value: 'Frontend', label: 'development' },
     { value: 'WordPress', label: 'engineering' },
-    { value: 'Creative', label: 'digital experiences' },
+    { value: 'Creative', label: 'experiences' },
   ],
 };
 
@@ -26,22 +26,22 @@ export const services = {
   title: 'From pixels to production',
   items: [
     {
-      icon: 'code-2',
+      icon: 'code-xml',
       title: 'Frontend development',
       text: 'Thoughtful, responsive interfaces built with modern technologies, clean code and an eye for detail.',
     },
     {
-      icon: 'layers',
+      icon: 'blocks',
       title: 'WordPress & Multisites',
       text: 'Custom themes, advanced content architectures and scalable multisite networks with reusable components, centralized management and intuitive editing experiences.',
     },
     {
-      icon: 'sparkles',
+      icon: 'wand-sparkles',
       title: 'Creative experiences',
       text: 'Expressive motion, fluid transitions and purposeful interactions that transform static designs into immersive digital experiences.',
     },
     {
-      icon: 'server',
+      icon: 'network',
       title: 'Web infrastructure',
       text: 'Performance, hosting, integrations and technical solutions that keep the experience running behind the scenes.',
     },

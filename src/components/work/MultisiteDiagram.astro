@@ -1,0 +1,50 @@
+---
+const layers = [
+  ['Templates', 'Elementor'],
+  ['Dynamic content', 'ACF'],
+  ['Shared features', 'Plugins'],
+];
+const operations = ['Network updates', 'Server health monitoring', 'Website migrations'];
+---
+<figure class="not-prose tint-panel overflow-hidden rounded-card p-[4%] sm:p-[6%]">
+  <div class="mx-auto max-w-xl text-center">
+    <div class="mx-auto max-w-xs rounded-xl bg-night px-4 py-5 text-night-ink">
+      <p class="font-medium">WordPress Multisite</p>
+      <p class="mt-1 text-sm text-accent">Shared infrastructure</p>
+    </div>
+    <div class="mx-auto h-6 w-px bg-line-strong"></div>
+    <div class="mx-auto h-px w-2/3 bg-line-strong"></div>
+    <div class="grid grid-cols-3 gap-2 sm:gap-4">
+      {layers.map(([name, detail]) => (
+        <div>
+          <div class="mx-auto h-4 w-px bg-line-strong"></div>
+          <div class="rounded-lg border border-line bg-surface px-1 py-4">
+            <p class="text-xs font-medium sm:text-base">{name}</p>
+            <p class="mt-1 text-xs text-muted sm:text-sm">{detail}</p>
+          </div>
+          <div class="mx-auto h-4 w-px bg-line-strong"></div>
+        </div>
+      ))}
+    </div>
+    <div class="mx-auto h-px w-2/3 bg-line-strong"></div>
+    <div class="mx-auto h-6 w-px bg-line-strong"></div>
+    <div class="rounded-xl border border-line bg-surface p-5 sm:p-7">
+      <p class="text-section">300+</p>
+      <p class="mt-1 text-sm text-muted">Financial advisor websites</p>
+      <div class="mx-auto mt-5 grid max-w-sm grid-cols-6 gap-2" aria-hidden="true">
+        {Array.from({length: 12}, (_, i) => (
+          <svg viewBox="0 0 44 28" class:list={['w-full rounded border border-line-strong', i === 0 || i === 8 ? 'bg-[#d4f84a] text-[#121211]' : 'bg-sunken text-muted']} fill="none" stroke="currentColor" stroke-width=".8">
+            <path d="M0 7H44 M5 12H19 M5 16H19 M5 20H15 M25 12H39V23H25Z" />
+          </svg>
+        ))}
+      </div>
+    </div>
+    <div class="mx-auto h-6 w-px border-l border-dashed border-line-strong"></div>
+    <div class="rounded-xl border border-line bg-sunken p-4">
+      <p class="text-xs font-medium tracking-widest uppercase">Ongoing operations</p>
+      <div class="mt-4 grid grid-cols-3 divide-x divide-line text-xs text-body sm:text-sm">
+        {operations.map((operation) => <p class="px-2">{operation}</p>)}
+      </div>
+    </div>
+  </div>
+</figure>

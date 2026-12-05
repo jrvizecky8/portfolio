@@ -12,6 +12,7 @@ interface Props {
 
 const { project, eager = false, headingLevel: Heading = 'h3' } = Astro.props;
 const { title, client, year, services, cover, coverAlt, tint } = project.data;
+const titleBreak = title === 'A connected ecosystem of financial advisor websites' ? title.indexOf(' of ') : title.indexOf(' & ');
 ---
 
 <article class="project-card reveal relative" style={`--tint: ${tint}`}>
@@ -38,12 +39,17 @@ const { title, client, year, services, cover, coverAlt, tint } = project.data;
   </div>
   <Heading class="mt-2 text-title">
     <a href={projectHref(project)} class="after:absolute after:inset-0 focus-visible:outline-none">
-      {title}
+      {titleBreak >= 0 ? (
+        <>
+          <span class="block">{title.slice(0, titleBreak)}</span>
+          <span class="block">{title.slice(titleBreak + 1)}</span>
+        </>
+      ) : title}
     </a>
   </Heading>
   {services.length > 0 && (
     <ul class="mt-4 flex flex-wrap gap-1.5" aria-label="Services">
-      {services.slice(0, 3).map((service) => (
+      {services.map((service) => (
         <li class="chip">{service}</li>
       ))}
     </ul>

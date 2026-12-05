@@ -32,7 +32,7 @@ export const about = {
     groups: [
       { icon: 'code-xml', title: 'Frontend development', items: ['HTML & CSS', 'JavaScript', 'PHP', 'Vue.js', 'Tailwind CSS', 'Astro'] },
       { icon: 'blocks', title: 'WordPress & CMS', items: ['ACF', 'Multisites', 'Gutenberg', 'Custom Blocks', 'Page Builders', 'HubSpot CMS'] },
-      { icon: 'wand-sparkles', title: 'Creative development', items: ['Animations', 'Interactions', 'Responsiveness', 'Accessibility', 'Figma', 'Framer'] },
+      { icon: 'wand-sparkles', title: 'Creative experiences', items: ['Animations', 'Interactions', 'Responsiveness', 'Accessibility', 'Figma', 'Framer'] },
       { icon: 'network', title: 'Infrastructure & tooling', items: ['Cloudflare', 'AWS', 'Git & GitHub', 'Linux & SSH', 'WP-CLI', 'Web Hosting', 'API Integrations', 'DNS & CDN', 'Performance'] },
     ],
   },

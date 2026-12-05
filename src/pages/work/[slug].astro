@@ -60,8 +60,20 @@ const meta = [
           </li>
         </ol>
       </nav>
-      <h1 class="rise mt-8 max-w-[22ch] text-headline" style="--rise-step: 1">
-        {title}
+      <h1 class:list={["rise mt-8 text-headline", !title.includes(" & ") && title !== "A connected ecosystem of financial advisor websites" && "max-w-[22ch]"]} style="--rise-step: 1">
+        {title === 'A connected ecosystem of financial advisor websites' ? (
+          <>
+            <span class="block">A connected ecosystem</span>
+            <span class="serif block">of financial advisor websites.</span>
+          </>
+        ) : title.includes(' & ') ? (
+          <>
+            <span class="block">{title.slice(0, title.indexOf(' & '))}</span>
+            <span class="serif block">{title.slice(title.indexOf(' & ') + 1).replace(/\.$/, '') + '.'}</span>
+          </>
+        ) : (
+          title.endsWith('.') ? title : title + '.'
+        )}
       </h1>
       <p class="rise mt-6 max-w-2xl text-lead text-body" style="--rise-step: 2">
         {summary}

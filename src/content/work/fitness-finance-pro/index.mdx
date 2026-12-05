@@ -1,0 +1,38 @@
+---
+title: Scalable podcast plugin & tailored website design
+client: Fitness Finance Pro
+summary: A custom-designed WordPress website backed by a reusable podcast plugin, delivering a seamless listening experience across a network of financial advisor websites.
+year: 2025
+role: Web Designer & WordPress Plugin Developer
+services: [Plugin Development, Vue.js, Web Design, WordPress, Static Conversion]
+cover: ./homepage.webp
+coverAlt: Fitness Finance Pro desktop homepage with host portraits and introductory content
+tint: '#dce7eb'
+order: 0
+featured: true
+url: https://fitnessfinancepro.com/
+---
+
+import podcast from './podcast.webp';
+
+Fitness Finance Pro brings physical wellness and financial confidence together through conversations, educational resources and a regularly updated podcast. I designed and developed the website alongside the custom media plugin that powers its episode experience.
+
+## Custom media engineering
+
+Using an existing Laravel API provided by Luson Media's full-stack team, I developed a reusable Vue.js audio player integrated into WordPress. I connected the frontend to the API to retrieve podcast episode data and present it through an interface combining episode selection, playback controls, descriptions and publication dates, alongside links to external podcast platforms.
+
+<Figure src={podcast} alt="Podcast page showing audio controls, episode descriptions and a dated episode list" caption="The podcast interface brings episode discovery and listening into a single experience." />
+
+## Built for reuse
+
+Luson Media offered a podcast program to its financial advisors, creating a need for a consistent, reusable media experience across its advisor websites. Rather than developing individual players for each website, I built a Vue.js-powered WordPress plugin that could be integrated across different brands and websites.
+
+The plugin was used on more than 30 financial advisor websites. Fitness Finance Pro showcases how the shared functionality could be incorporated into a custom-designed website while maintaining its own visual identity.
+
+<Stats items={[{ value: '30+', label: 'Advisor websites' }, { value: '1', label: 'Reusable plugin' }, { value: '1', label: 'Centralized API' }]} />
+
+## From WordPress to static
+
+The website was subsequently converted to static HTML using an existing conversion tool, while retaining the dynamic podcast experience. This separates the published website from its original WordPress authoring environment.
+
+[Explore the live podcast player](https://fitnessfinancepro.com/all-episodes/index.html)

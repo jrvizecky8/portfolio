@@ -28,7 +28,7 @@ import { siteConfig } from '@/config/site';
     <span class="serif block">{hero.highlight}</span>
   </h1>
 
-  <div class="mt-10 grid gap-12 lg:mt-14 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
+  <div class="mt-7 grid gap-12 lg:mt-9 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
     <div class="rise" style="--rise-step: 2">
       <p class="max-w-xl text-lead text-body">{hero.text}</p>
       <div class="mt-8 flex flex-wrap gap-3">
@@ -47,7 +47,7 @@ import { siteConfig } from '@/config/site';
       style="--rise-step: 3"
     >
       {hero.facts.map((fact) => (
-        <div class="flex flex-col-reverse gap-1">
+        <div class="flex flex-col-reverse gap-1 text-center">
           <dt class="text-xs leading-snug text-muted sm:text-sm sm:whitespace-nowrap">{fact.label}</dt>
           <dd class="text-base leading-tight font-medium tracking-tight sm:text-xl lg:text-2xl">{fact.value}</dd>
         </div>
