@@ -1,9 +1,9 @@
 {
-  "name": "maria-astro-theme",
-  "description": "A free Astro portfolio theme for UX and product designers, with MDX case studies, a resume page, light and dark modes, and cookie consent.",
+  "name": "james-vizecky-portfolio",
+  "description": "Personal portfolio of James Vizecky, Frontend and Creative Developer.",
   "type": "module",
-  "version": "3.0.1",
-  "author": "Andrei Alba",
+  "version": "1.0.0",
+  "author": "James Vizecky",
   "license": "MIT",
   "private": true,
   "keywords": [
@@ -19,10 +19,10 @@
     "mdx",
     "tailwindcss"
   ],
-  "homepage": "https://maria.xocoweb.workers.dev/",
+  "homepage": "https://jamesvizecky.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/xocothemes/maria.git"
+    "url": "https://github.com/jrvizecky8/portfolio.git"
   },
   "engines": {
     "node": ">=22.12.0"
